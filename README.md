@@ -25,6 +25,10 @@ It supports both **Student Admission** and **Resume / CV** workflows with automa
 
 ## Architecture & Workflow
 
+<p align="center">
+  <img src="docs/architecture-workflow.png" alt="DocLedger Architecture and Workflow" width="100%" />
+</p>
+
 ```text
 Upload (.pdf / .docx / .md / .jpg / .png) or Entire Folder
    │
