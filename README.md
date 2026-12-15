@@ -29,24 +29,6 @@ It supports both **Student Admission** and **Resume / CV** workflows with automa
   <img src="docs/architecture-workflow.png" alt="DocLedger Architecture and Workflow" width="100%" />
 </p>
 
-```text
-Upload (.pdf / .docx / .md / .jpg / .png) or Entire Folder
-   │
-   ▼
-Unified Reader (PyMuPDF + Hyperlinks | python-docx Tables | OpenCV + RapidOCR)
-   │
-   ▼
-Zero-Cost Pattern Parser (Auto-Detect Admission vs. Resume, Regex, Fuzzy Labels, 2-Col Sidebar OCR)
-   │
-   ├──► Split-Screen Verification (Inline Document / OCR Text + Confidence Badges + Edit Reset)
-   │
-   └──► Folder One-by-One Batch Queue ──► SQLite / PostgreSQL + Persistent File Storage
-                                                  │
-                                                  ▼
-                                      Admin Review Queue (/admin)
-                           (Inspect Original File · Save Edits · Approve / Reject · Audit Trail · Export CSV)
-```
-
 ---
 
 ## Key Features
