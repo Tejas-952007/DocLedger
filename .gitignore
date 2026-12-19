@@ -14,4 +14,11 @@ frontend/out/
 
 # OS / Misc
 .DS_Store
+Thumbs.db
 *.pyc
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
